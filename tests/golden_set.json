@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "resume": "Python developer. Skills: Python, SQL, FastAPI, REST APIs, Git.",
+    "expected_skills": ["Python", "SQL", "FastAPI", "REST APIs", "Git"]
+  },
+  {
+    "id": 2,
+    "resume": "Data analyst. Skills: Python, Pandas, NumPy, SQL, Excel, data visualization.",
+    "expected_skills": ["Python", "Pandas", "NumPy", "SQL", "Excel", "Data Visualization"]
+  },
+  {
+    "id": 3,
+    "resume": "Machine learning developer. Skills: Python, scikit-learn, regression, classification, Pandas.",
+    "expected_skills": ["Python", "scikit-learn", "Regression", "Classification", "Pandas"]
+  },
+  {
+    "id": 4,
+    "resume": "Backend developer. Skills: Java, Spring Boot, REST APIs, PostgreSQL, Git.",
+    "expected_skills": ["Java", "Spring Boot", "REST APIs", "PostgreSQL", "Git"]
+  },
+  {
+    "id": 5,
+    "resume": "NLP developer. Skills: Python, NLP, tokenization, embeddings, BERT, FastAPI.",
+    "expected_skills": ["Python", "NLP", "Tokenization", "Embeddings", "BERT", "FastAPI"]
+  },
+  {
+    "id": 6,
+    "resume": "Frontend developer. Skills: JavaScript, React, HTML, CSS, REST APIs.",
+    "expected_skills": ["JavaScript", "React", "HTML", "CSS", "REST APIs"]
+  },
+  {
+    "id": 7,
+    "resume": "Database developer. Skills: SQL, MySQL, PostgreSQL, database design, Python.",
+    "expected_skills": ["SQL", "MySQL", "PostgreSQL", "Database Design", "Python"]
+  },
+  {
+    "id": 8,
+    "resume": "Generative AI developer. Skills: Python, LLMs, prompt engineering, embeddings, FastAPI, GitHub.",
+    "expected_skills": ["Python", "LLMs", "Prompt Engineering", "Embeddings", "FastAPI", "GitHub"]
+  }
+]
