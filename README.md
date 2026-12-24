@@ -189,4 +189,12 @@ The system may still produce inaccurate or biased results. Regular testing, prom
 
 ## Author
 
+## Future Improvements
+
+- Add OCR support for scanned PDF resumes.
+- Improve skill extraction accuracy.
+- Add a frontend dashboard.
+- Support multiple resume formats.
+- Add detailed candidate comparison.
+
 Developed as a Python and AI project using FastAPI and Google Gemini.
